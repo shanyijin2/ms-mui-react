@@ -1,0 +1,24 @@
+{
+  "recommendations": [
+    "editorconfig.editorconfig",
+    "dbaeumer.vscode-eslint",
+    "orta.vscode-jest",
+    "esbenp.prettier-vscode",
+    "styled-components.vscode-styled-components",
+    "ritwickdey.liveserver",
+    "vincaslt.highlight-matching-tag",
+    "eamodio.gitlens",
+    "mhutchie.git-graph",
+    "dsznajder.es7-react-js-snippets",
+    "antfu.iconify",
+    "mrmlnc.vscode-less",
+    "shd101wyy.markdown-preview-enhanced",
+    "zhuangtongfa.material-theme",
+    "alduncanson.react-hooks-snippets",
+    "hungvo.htext",
+    "gruntfuggly.todo-tree",
+    "infeng.vscode-react-typescript",
+    "vscode-icons-team.vscode-icons",
+    "vue.volar"
+  ]
+}

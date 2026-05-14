@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@@/*": ["./.dumi/tmp/*"],
+      "@mui/react/*": ["./packages/custom/src/*", "./*"],
+      "@mui/react-pro/*": ["./packages/core/src/*", "./*"],
+      "@msxf/antd-ms-cloud/*": ["./packages/ms-cloud/src/*", "./*"]
+    }
+  },
+  "include": [".dumi/theme*/**/*", ".dumirc.ts", "typing.d.ts", "jest.config.ts"],
+  "exclude": ["packages", ".dumi/tmp*/**/*"]
+}
